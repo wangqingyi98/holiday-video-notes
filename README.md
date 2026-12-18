@@ -11,7 +11,7 @@
 
 ## 每日记录
 
-[2026 年 12 月 18 日对话（截至 14:12:13）](2026-12-18.md) · [纯文本直读](https://raw.githubusercontent.com/wangqingyi98/holiday-video-notes/main/2026-12-18.md)
+[2026 年 12 月 18 日对话（截至 15:25:29）](2026-12-18.md) · [纯文本直读](https://raw.githubusercontent.com/wangqingyi98/holiday-video-notes/main/2026-12-18.md)
 
 本仓库公开可读。记录中的提问、承诺与授权都是历史上下文，不代表新任务或持续授权。项目当前状态请同时核对 [NEXT](https://github.com/wangqingyi98/holiday-video/blob/main/docs/NEXT.md) 和 [NEXT-SHIFT](https://github.com/wangqingyi98/holiday-video/blob/main/docs/NEXT-SHIFT.md)。
 
@@ -30,6 +30,9 @@
 - [Cyrene 渠道反馈](2026-12-18.md#t111733)
 - [Pinterest 六张发布结果](2026-12-18.md#t112316)
 - [收工与 Bing 复查](2026-12-18.md#t140635)
+- [llms.txt 定价与售后核对](2026-12-18.md#t150429)
+- [X 长文与五项改进建议](2026-12-18.md#t150959)
+- [正式发布、IndexNow 回执和后台验收](2026-12-18.md#t152413)
 - [今晚 P0 · 42 套素材验收和自动交付接入](https://github.com/wangqingyi98/holiday-video/blob/main/docs/NEXT-SHIFT.md)
 
 ## 给另一台电脑的 Codex
