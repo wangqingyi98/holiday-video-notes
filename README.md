@@ -11,6 +11,10 @@
 
 ## 每日记录
 
+[2026 年 12 月 21 日对话（截至 16:50:52）](2026-12-21.md) · [本日复盘与接续问题](REVIEW-2026-12-21.md) · [可复制的 AI 协作提示词](AI-COLLABORATION.md) · [纯文本直读](https://raw.githubusercontent.com/wangqingyi98/holiday-video-notes/main/2026-12-21.md)
+
+12 月 19 至 20 日未见本对话的独立逐日记录。周末实施结果可查[主仓库交接](https://github.com/wangqingyi98/holiday-video/blob/main/docs/NEXT-SHIFT.md)。
+
 [2026 年 12 月 18 日对话（截至 16:30:43）](2026-12-18.md) · [纯文本直读](https://raw.githubusercontent.com/wangqingyi98/holiday-video-notes/main/2026-12-18.md)
 
 本仓库公开可读。记录中的提问、承诺与授权都是历史上下文，不代表新任务或持续授权。项目当前状态请同时核对 [NEXT](https://github.com/wangqingyi98/holiday-video/blob/main/docs/NEXT.md) 和 [NEXT-SHIFT](https://github.com/wangqingyi98/holiday-video/blob/main/docs/NEXT-SHIFT.md)。
@@ -38,6 +42,6 @@
 - [SEO 和 GEO 复测及品牌混淆](2026-12-18.md#t163043)
 - [今晚 P0 · 42 套素材验收和自动交付接入](https://github.com/wangqingyi98/holiday-video/blob/main/docs/NEXT-SHIFT.md)
 
-## 给另一台电脑的 Codex
+## 12 月 18 日给另一台电脑的 Codex（历史）
 
 请读取本日对话和项目交接文档，先核对真实素材库存、42 套验收与自动交付的完成证据。网页组合测试与实物库存验收分开记录。Reddit 暂停，外链由 Cyrene 负责。
