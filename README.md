@@ -9,9 +9,17 @@
 - 只记录本项目当前对话。其他聊天、附件原件、底层日志和后台指令不入库。历史记录不是执行授权。
 - 推送后检查远端版本和匿名访问。缺失时段或未完成的同步需明确标注。
 
+## 12 月 21 日晚至 22 日凌晨
+
+1. [项目复盘 · 首单从哪里来，亚马逊运营经验怎么用](REVIEW-2026-12-21.md#evening)
+2. [工作流拆解 · 购物动作、运营判断和一段可复制的提问](AI-WORKFLOW.md)
+3. [晚间对话选段](2026-12-21.md#evening-chat) · [零点后的问答](2026-12-22.md)
+
 ## 每日记录
 
-[2026 年 12 月 21 日对话（截至 16:55:29）](2026-12-21.md) · [本日复盘与接续问题](REVIEW-2026-12-21.md) · [可复制的 AI 协作提示词](AI-COLLABORATION.md) · [纯文本直读](https://raw.githubusercontent.com/wangqingyi98/holiday-video-notes/main/2026-12-21.md)
+[2026 年 12 月 22 日复盘选段（截至 00:13:41）](2026-12-22.md)
+
+[2026 年 12 月 21 日对话（下午截至 16:55:29，晚间复盘选段截至 23:26:22）](2026-12-21.md) · [本日复盘与接续问题](REVIEW-2026-12-21.md) · [可复制的 AI 协作提示词](AI-COLLABORATION.md) · [纯文本直读](https://raw.githubusercontent.com/wangqingyi98/holiday-video-notes/main/2026-12-21.md)
 
 12 月 19 至 20 日未见本对话的独立逐日记录。周末实施结果可查[主仓库交接](https://github.com/wangqingyi98/holiday-video/blob/main/docs/NEXT-SHIFT.md)。
 
