@@ -1,5 +1,12 @@
 # Wonderpost 对话归档
 
+## 12 月 22 日晚至 23 日凌晨 · 先读这两页
+
+1. [复盘 · 没有现成流量，第一位家长从哪里来？](REVIEW-2026-12-23.md)　对照哥飞的两次导流、Wellness Mom Hub 的回信、Freemeans 刊登和八条 X 留言。
+2. [知识拆解 · 没有词库和畅销榜，怎样找竞对？](KNOWLEDGE-2026-12-23.md)　[从家长原话找词](KNOWLEDGE-2026-12-23.md#example) · [查榜单和网页历史](KNOWLEDGE-2026-12-23.md#tools) · [判断外链质量](KNOWLEDGE-2026-12-23.md#links) · [Sunday、苏苏、大罗的选读段落](KNOWLEDGE-2026-12-23.md#reading)
+
+[原项目的外链跟进时间线](https://github.com/wangqingyi98/holiday-video/blob/main/docs/OUTREACH-1222.md#wellness-mom-hub)　12 月 23 日已答复 Wellness Mom Hub，等待编辑决定。这两页是专题整理，逐日对话的归档截止时间见下方。
+
 ## 收工归档约定
 
 每天北京时间 18:00 同步当前 Wonderpost 对话。提前说“收工”时，当场同步。当天再次更新只补充新内容，晚于当次截止时间的对话归入原日期。无新对话不生成空文件。
