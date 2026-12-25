@@ -1,5 +1,13 @@
 # Wonderpost 对话归档
 
+## 12 月 25 日 · 15 天复盘与下一个独立站
+
+- **[先读完整复盘](REVIEW-2026-12-25.md)**　12 月 10 日立项至圣诞节，分开核对首笔收入、产品交付与学习目标。
+- **[逐项动作账](review-2026-12-25/ACTIONS.md)**　222 条本线程输入和 40 条跨端、晚间或回忆补记。每条都分开记录发起人的动作、交办和实际执行。[筛选 CSV](review-2026-12-25/actions.csv) · [从提交反查动作](review-2026-12-25/EVIDENCE.md)
+- **[经营数字与口径](review-2026-12-25/RESULTS.md)** · [22 家首投及社区反馈](review-2026-12-25/CHANNELS.md)　经营数字截至 12 月 25 日 11:19 北京时间。
+- **[下一站 SOP](SOP-INDEPENDENT-SITE.md)** · [开工工作表与接力模板](templates/NEXT-SITE.md)　从市场、报价、首批触达到正式收款、履约与复盘。
+- **[下载单文件离线阅读页](https://github.com/wangqingyi98/holiday-video-notes/raw/refs/heads/main/review-2026-12-25/Wonderpost.html)**　保存后用浏览器打开。可按日期、来源、状态、关键词或完整编号筛选。文内资料可离线阅读，外部原始证据需要联网。
+
 ## 12 月 22 日晚至 23 日凌晨 · 先读这两页
 
 1. [复盘 · 没有现成流量，第一位家长从哪里来？](REVIEW-2026-12-23.md)　对照哥飞的两次导流、Wellness Mom Hub 的回信、Freemeans 刊登和八条 X 留言。
